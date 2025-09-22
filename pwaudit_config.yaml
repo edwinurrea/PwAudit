@@ -1,0 +1,48 @@
+##
+
+#########################
+# Input - Controls what input is being used to test
+#       manual    - boolean - switches if being provided a list
+#       minimum   - integer - the minimum length of the input
+#       maximum   - integer - the maximum length of the output
+#       lowercase - boolean - whether to use lowercase alphabet
+#       uppercase - boolean - whether to use uppercase alphabet
+#       numbers   - boolean - whether to use digits/numbers
+#       specials  - boolean - whether to use special characters
+#################################
+input:
+  manual: false
+  minimum: 6
+  maximum: 6
+  lowercase: true
+  uppercase: false
+  numbers: false
+  specials: false
+
+#########################
+# Algorithm - Controls what input is being used to test
+#       type      - string  - bruteforce or dictionary
+#       minimum   - integer - the minimum length the algorithm will start at
+#       lowercase - boolean - whether to use lowercase alphabet
+#       uppercase - boolean - whether to use uppercase alphabet
+#       numbers   - boolean - whether to use digits/numbers
+#       specials  - boolean - whether to use special characters
+#################################
+algorithm:
+  type: bruteForce
+  minimum: 6
+  lowercase: true
+  uppercase: true
+  numbers: true
+  specials: true
+
+#########################
+# Test - Controls the test objective
+#       successTarget - string  - bruteforce or dictionary
+#       duration      - integer - how long in seconds the algorithm will attempt before failing
+#       attempts      - integer - total of attempts to try
+#################################
+test:
+  success_target: 1
+  duration: 60
+  attempts: 5
