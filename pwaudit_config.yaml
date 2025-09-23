@@ -31,18 +31,18 @@ input:
 algorithm:
   type: bruteForce
   minimum: 6
+  maximum: 6
   lowercase: true
-  uppercase: true
-  numbers: true
-  specials: true
+  uppercase: false
+  numbers: false
+  specials: false
 
 #########################
 # Test - Controls the test objective
 #       successTarget - string  - bruteforce or dictionary
-#       duration      - integer - how long in seconds the algorithm will attempt before failing
-#       attempts      - integer - total of attempts to try
+#       timeout       - integer - how long in seconds the algorithm will attempt before failing
+#       passwords      - integer - total of inputs to try
 #################################
 test:
-  success_target: 1
-  duration: 60
-  attempts: 5
+  timeout: 60
+  passwords: 10
