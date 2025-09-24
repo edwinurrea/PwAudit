@@ -2,7 +2,7 @@
 
 #########################
 # Input - Controls what input is being used to test
-#       manual    - boolean - switches if being provided a list
+#       mode      - String  - dataset | auto | manual
 #       minimum   - integer - the minimum length of the input
 #       maximum   - integer - the maximum length of the output
 #       lowercase - boolean - whether to use lowercase alphabet
@@ -11,31 +11,34 @@
 #       specials  - boolean - whether to use special characters
 #################################
 input:
-  manual: false
-  minimum: 6
-  maximum: 6
+  mode: dataset
+  input_file_name: word+year.txt
+  minimum: 4
+  maximum: 4
   lowercase: true
-  uppercase: false
-  numbers: false
-  specials: false
+  uppercase: true
+  numbers: true
+  specials: true
 
 #########################
 # Algorithm - Controls what input is being used to test
-#       type      - string  - bruteforce or dictionary
-#       minimum   - integer - the minimum length the algorithm will start at
-#       lowercase - boolean - whether to use lowercase alphabet
-#       uppercase - boolean - whether to use uppercase alphabet
-#       numbers   - boolean - whether to use digits/numbers
-#       specials  - boolean - whether to use special characters
+#       type       - string  - bruteforce or dictionary
+#       minimum    - integer - the minimum length the algorithm will start at
+#       lowercase  - boolean - whether to use lowercase alphabet
+#       uppercase  - boolean - whether to use uppercase alphabet
+#       numbers    - boolean - whether to use digits/numbers
+#       specials   - boolean - whether to use special characters
+#       dictionary - String - the dictionary pattern to follow
 #################################
 algorithm:
   type: bruteForce
-  minimum: 6
-  maximum: 6
+  minimum: 1
+  maximum: 12
   lowercase: true
   uppercase: false
-  numbers: false
+  numbers: true
   specials: false
+  dictionary: word+year
 
 #########################
 # Test - Controls the test objective
@@ -44,5 +47,5 @@ algorithm:
 #       passwords      - integer - total of inputs to try
 #################################
 test:
-  timeout: 60
+  timeout: 0
   passwords: 10
