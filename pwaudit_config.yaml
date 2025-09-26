@@ -1,5 +1,3 @@
-##
-
 #########################
 # Input - Controls what input is being used to test
 #       mode      - String  - dataset | auto | manual
@@ -13,8 +11,8 @@
 input:
   mode: dataset
   input_file_name: word+year.txt
-  minimum: 4
-  maximum: 4
+  minimum: 6
+  maximum: 6
   lowercase: true
   uppercase: true
   numbers: true
@@ -31,13 +29,13 @@ input:
 #       dictionary - String - the dictionary pattern to follow
 #################################
 algorithm:
-  type: bruteForce
+  type: dictionary
   minimum: 1
   maximum: 12
   lowercase: true
-  uppercase: false
+  uppercase: true
   numbers: true
-  specials: false
+  specials: true
   dictionary: word+year
 
 #########################

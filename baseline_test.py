@@ -1,15 +1,32 @@
-# Baseline Test
+"""
+File: baseline_test.py
+Description: Attempts to crack passwords of varying complexity through either bruteForce or dictionary
+"""
+import csv
 import datetime
 import itertools
+import math
 import random
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import yaml
 import string
 
+#Global Variables
 config_file_path = 'pwaudit_config.yaml'
 debug_mode = True
 
+
 def load_config(path):
+    """
+    Loads the configuraiton for the test
+
+    Args:
+        path (str): The configuration file path
+
+    Returns:
+        config: The config object or None
+    """
     try:
         with open(path, 'r') as config:
             config = yaml.safe_load(config)
@@ -20,35 +37,53 @@ def load_config(path):
     except yaml.YAMLError as exc:
         print(f"Error parsing YAML file: {exc}")
         return None
-
-def read_entire_file(filename):
+def select_random_input(filename):
     """
-    Reads a file line by line, and returns a single, randomly selected row.
+    Selects a random input from a file
+
+    Args:
+        filename (str): The name of the file to read data from. Must be in the input directory
+
+    Returns:
+        A random row from the input file
     """
     try:
         with open('input/' + filename, 'r', encoding='utf-8') as file:
-            # 1. Read all lines into a list
             lines = file.readlines()
-
-            # 2. Check if the file is empty (excluding a potential header if needed)
             if not lines:
                 return "Error: File is empty."
-
-            # 3. Use random.choice() to select one line
             random_row = random.choice(lines)
-
-            # Optional: Use .strip() to remove the trailing newline (\n) character
             return random_row.strip()
-
     except FileNotFoundError:
         return f"Error: The file '{filename}' was not found."
-
+def read_csv_to_list(filename, column_index=0):
+    """Reads a CSV file and returns a list of strings from the given column."""
+    result = []
+    with open(filename, newline='', encoding='utf-8') as csvfile:
+        reader = csv.reader(csvfile)
+        for row in reader:
+            if len(row) > column_index:   # make sure the column exists
+                result.append(row[column_index].strip())
+    return result
 def set_input(config):
+    """
+    Sets how the input is collected (manual, auto, dataset)
+
+    Args:
+        config (str): The configuration object
+
+    Returns:
+        A password to crack
+    """
     input_config = config['input']
+    input_string=''
+    # manual - will ask user for input
     if input_config['mode'] == 'manual':
-        return input("Enter the password to crack against ")
+        input_string = input("Enter the password to crack against ")
+    # dataset - will grab a random row from the input file
     if input_config['mode'] == 'dataset':
-        return read_entire_file(input_config['input_file_name'])
+        input_string = select_random_input(input_config['input_file_name'])
+    # auto - will generate the password to crack based on configuration provided
     if input_config['mode'] == 'auto':
         characters = ""
         minimum = input_config['minimum']
@@ -64,12 +99,18 @@ def set_input(config):
         if input_config['specials']:
             characters += string.punctuation
         if debug_mode: print(characters)
-        return ''.join(random.choice(characters) for _ in range(random_size))
-    return None
-
-config_data = load_config(config_file_path)
-
+        input_string = ''.join(random.choice(characters) for _ in range(random_size))
+    print(string_complexity(input_string)) #Outputs the string complexity
+    return input_string
 def run_with_timeout(func, config, timeout_seconds):
+    """
+    Runs a function with a timeout
+
+    Args:
+        func(str): The string of the function to run
+        config (str): The configuration object
+        timeout_seconds (int): how long seconds the function should run up to
+    """
     with ThreadPoolExecutor(max_workers=1) as executor:
         future = executor.submit(func, config)
         try:
@@ -77,50 +118,99 @@ def run_with_timeout(func, config, timeout_seconds):
         except TimeoutError:
             executor.shutdown(wait=False, cancel_futures=True)
             raise
-def dictionary_attack(config_data):
-        """
-        Simulates a password check using dictionary lists defined in config_data.
-        """
-        words = [
-            'time', 'admin', 'person', 'year', 'way', 'day', 'thing',
-            'man', 'world', 'life', 'hand', 'part', 'child',
-            'eye', 'woman', 'place', 'work', 'week', 'case',
-            'point', 'government', 'company', 'number', 'system',
-            'business', 'group', 'problem', 'home', 'money',
-            'family', 'room', 'area', 'nation', 'story', 'lot', 'password','qwerty'
-        ]
-        years = [str(y) for y in range(1900, 2100)]
+def has_dictionary_word(s):
+    """
+    Determines if the input string has a word from the word dataset
 
-        test_input = set_input(config_data)
-        dictionary = config_data['algorithm']['dictionary']
+    Args:
+        s(str): The input string
 
-        # Ensure dictionary is treated as a list of components
-        array = dictionary.split(',')
+    Returns:
+        true/false on whether the input string had a word
+    """
+    wordlist=read_csv_to_list('resources/word_list.csv')
+    s_lower = s.lower()
+    return any(word in s_lower for word in wordlist)
+def string_complexity(s: str):
+    """
+    Rates the complexity of a string based on length, components, uniqueness of characters, entropy, pool_size, and search space.
+    Provides a scoring and rating.
+    If it contains a word from the dictionary list it will deduct significantly from the scoring.
 
-        start_time = datetime.datetime.now()
-        sequences_to_test = []
+    Args:
+        s(str): The input string
 
-        for component in array:
-            match component.strip():
-                case "word":
-                    sequences_to_test.append(words)
-                case "year":
-                    sequences_to_test.append(years)
-                case "word+year":
-                    combinations = (w + y for w, y in itertools.product(words, years))
-                    sequences_to_test.append(combinations)
-                case _:
-                    print(f"Warning: Unknown dictionary component '{component}' ignored.")
-        for password_candidate in itertools.chain(*sequences_to_test):
-            if str(password_candidate) == str(test_input):
-                end_time = datetime.datetime.now()
-                duration = end_time - start_time
-                print(f"Success! The password was found: {password_candidate}")
-                print(f"Duration: {duration}")
-                return True
-        return False
+    Returns:
+        true/false on whether the input string had a word
+    """
+    length = len(s)
+    counts = Counter(s)
 
+    # Character categories
+    has_lower = any(c.islower() for c in s)
+    has_upper = any(c.isupper() for c in s)
+    has_digit = any(c.isdigit() for c in s)
+    has_special = any(c in string.punctuation for c in s)
+
+    categories = {
+        "lowercase": has_lower,
+        "uppercase": has_upper,
+        "digits": has_digit,
+        "specials": has_special,
+    }
+    category_count = sum(categories.values())
+
+    # Shannon entropy
+    probs = [count / length for count in counts.values()] if length else [0]
+    entropy = -sum(p * math.log2(p) for p in probs) if length else 0
+
+    # Character pool size based on categories
+    pool_size = 0
+    if has_lower: pool_size += 26
+    if has_upper: pool_size += 26
+    if has_digit: pool_size += 10
+    if has_special: pool_size += len(string.punctuation)
+
+    # Estimated search space (password possibilities)
+    search_space = pool_size ** length if pool_size else 0
+
+    # Rating score
+    score = length + (category_count * 5) + int(entropy * 2)
+    contains_word = has_dictionary_word(s)
+
+    if contains_word:
+        score -= 15
+        if score < 0: score = 0
+    if score < 15:
+        rating = "Weak"
+    elif score < 25:
+        rating = "Medium"
+    elif score < 35:
+        rating = "Strong"
+    else:
+        rating = "Very Strong"
+
+    return {
+        "length": length,
+        "categories_used": categories,
+        "unique_characters": len(set(s)),
+        "entropy": entropy,
+        "pool_size": pool_size,
+        "search_space": search_space,
+        "score": score,
+        "rating": rating
+    }
+# Algorithms --------------------------------
 def brute_force(config_data):
+    """
+    Brute force will try all possible combinations possible.
+
+    Args:
+        config_data: The configuration
+
+    Returns:
+        true/false if password was cracked.
+    """
     test_input = set_input(config_data)
     print(f"The password to crack is: {test_input}")
     alg_config = config_data['algorithm']
@@ -148,7 +238,48 @@ def brute_force(config_data):
                 return True
     print("Password not found within the specified range.")
     return False
+def dictionary_attack(config_data):
+    """
+    Will form a string following a specific combination to attempt to crack the input
 
+    Args:
+        config_data: The configuration
+
+    Returns:
+        true/false if password was cracked.
+    """
+    words = read_csv_to_list('resources/word_list.csv')
+    years = [str(y) for y in range(1900, 2100)]
+
+    test_input = set_input(config_data)
+    dictionary = config_data['algorithm']['dictionary']
+
+    # Ensure dictionary is treated as a list of components
+    array = dictionary.split(',')
+
+    start_time = datetime.datetime.now()
+    sequences_to_test = []
+
+    for component in array:
+        match component.strip():
+            case "word":
+                sequences_to_test.append(words)
+            case "year":
+                sequences_to_test.append(years)
+            case "word+year":
+                combinations = (w + y for w, y in itertools.product(words, years))
+                sequences_to_test.append(combinations)
+            case _:
+                print(f"Warning: Unknown dictionary component '{component}' ignored.")
+    for password_candidate in itertools.chain(*sequences_to_test):
+        if str(password_candidate) == str(test_input):
+            end_time = datetime.datetime.now()
+            duration = end_time - start_time
+            print(f"Success! The password was found: {password_candidate}")
+            print(f"Duration: {duration}")
+            return True
+    return False
+config_data = load_config(config_file_path)
 algorithm_config = config_data['algorithm']
 test_config = config_data['test']
 ALGORITHM_MAP = {
