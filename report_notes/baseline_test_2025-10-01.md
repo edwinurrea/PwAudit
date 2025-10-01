@@ -13,4 +13,4 @@ What to Start:
 - Can we make a quadratic baseline?
 
 Issues:
-- The code has a bug with it's timeout that needs to be addressed
+- The code has a bug with its timeout that needs to be addressed
