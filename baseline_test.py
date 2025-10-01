@@ -6,17 +6,46 @@ import csv
 import datetime
 import itertools
 import math
+import os
 import random
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import yaml
 import string
 
+from tqdm import tqdm
+from tqdm.contrib.itertools import product
+
 #Global Variables
 config_file_path = 'pwaudit_config.yaml'
+log_path = 'input/log.csv'
 debug_mode = True
 
+def write_to_log(data_object):
+    """
+    Appends a dictionary as a new row to a CSV file.
+    Creates the file and writes headers if it doesn't exist.
 
+    Args:
+        log_path (str): The path to the CSV file.
+        data_object (dict): The dictionary containing the data for one row.
+    """
+    # Get the fieldnames from the keys of the dictionary
+    fieldnames = data_object.keys()
+
+    # Check if the file already exists to decide whether to write headers
+    file_exists = os.path.isfile(log_path)
+
+    # Open the file in append mode ('a') with newline=''
+    with open(log_path, 'a', newline='') as file:
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
+
+        # Write the header only if the file is being created
+        if not file_exists:
+            writer.writeheader()
+
+        # Write the data from the dictionary
+        writer.writerow(data_object)
 def load_config(path):
     """
     Loads the configuraiton for the test
@@ -198,7 +227,8 @@ def string_complexity(s: str):
         "pool_size": pool_size,
         "search_space": search_space,
         "score": score,
-        "rating": rating
+        "rating": rating,
+        "estimated_max_time_minutes": round((search_space/7000000)/60,2)
     }
 # Algorithms --------------------------------
 def brute_force(config_data):
@@ -212,6 +242,7 @@ def brute_force(config_data):
         true/false if password was cracked.
     """
     test_input = set_input(config_data)
+    test_results = (string_complexity(test_input))
     print(f"The password to crack is: {test_input}")
     alg_config = config_data['algorithm']
     characters = ''
@@ -227,17 +258,35 @@ def brute_force(config_data):
     max_length = alg_config['maximum']
     min_length = alg_config['minimum']
     start_time = datetime.datetime.now()
+    total_iterations = sum(len(characters) ** length for length in range(min_length, max_length + 1))
+    found = False
+    test_results["password"] = test_input
+    # Use a single progress bar for the entire search
+    with tqdm(total=total_iterations, unit="it", desc="Cracking Password") as pbar:
+        for length in range(min_length, max_length + 1):
+            for p in itertools.product(characters, repeat=length):
+                if ''.join(p) == test_input:
+                    # Ensure final messages are printed after the progress bar
+                    pbar.close()
+                    print(f"\nSuccess! The password was found: {''.join(p)}")
+                    # Use a flag to break out of all loops
+                    found = True
+                    break # Break inner loop
 
-    for length in range(min_length, max_length + 1):
-        for p in itertools.product(characters, repeat=length):
-            if ''.join(p) == test_input:
-                end_time = datetime.datetime.now()
-                duration = end_time - start_time
-                print(f"Success! The password was found: {''.join(p)}")
-                print(f"Duration: {duration}")
-                return True
-    print("Password not found within the specified range.")
-    return False
+                pbar.update(1)
+            if found:
+                break # Break outer loop
+    if not found:
+        print("\nPassword was not found within the specified length range.")
+    end_time = datetime.datetime.now()
+    duration = end_time - start_time
+    print(f"Duration: {duration}")
+    test_results["duration"] = duration
+    test_results["found"]=found
+    write_to_log(test_results)
+    return found
+
+
 def dictionary_attack(config_data):
     """
     Will form a string following a specific combination to attempt to crack the input

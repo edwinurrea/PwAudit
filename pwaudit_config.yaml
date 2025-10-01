@@ -9,10 +9,10 @@
 #       specials  - boolean - whether to use special characters
 #################################
 input:
-  mode: dataset
+  mode: auto
   input_file_name: word+year.txt
-  minimum: 6
-  maximum: 6
+  minimum: 5
+  maximum: 5
   lowercase: true
   uppercase: true
   numbers: true
@@ -29,9 +29,9 @@ input:
 #       dictionary - String - the dictionary pattern to follow
 #################################
 algorithm:
-  type: dictionary
-  minimum: 1
-  maximum: 12
+  type: bruteForce
+  minimum: 5
+  maximum: 5
   lowercase: true
   uppercase: true
   numbers: true
@@ -45,5 +45,5 @@ algorithm:
 #       passwords      - integer - total of inputs to try
 #################################
 test:
-  timeout: 0
+  timeout: 60
   passwords: 10
