@@ -2,7 +2,7 @@ This is a short summary of initial baseline tests completed on October 1st 2025:
 What was Done:
 - Brute Force tests simulated across different pool sizes
 - Search space is calculated with pool_size ** length
-- Time complexity is exponential O(k^n) where k is the search space
+- Time complexity is factorial O(n⋅n!)
 - pool_size is more important than length of password
 - 139 test results were recorded
 - Was able to achieve around 7M attempts a second
@@ -10,7 +10,7 @@ What was Done:
 
 What to Start:
 - These tests began at length 1 for guessing. Future tests where the algorithm starts at a higher range or at the same length would help narrow down.
-- Can we make a quadratic baseline?
+- Can we make an exponential or polynomial baseline?
 
 Issues:
 - The code has a bug with its timeout that needs to be addressed
