@@ -1,0 +1,529 @@
+running with timeout
+5
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+{'length': 5, 'categories_used': {'lowercase': True, 'uppercase': True, 'digits': False, 'specials': True}, 'unique_characters': 5, 'entropy': 2.321928094887362, 'pool_size': 84, 'search_space': 4182119424, 'score': 24, 'rating': 'Medium', 'estimated_max_time_minutes': 9.96}
+The password to crack is: |U;Ps
+Using character set: abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+Cracking Password:  21%|████████████████████▋                                                                              | 1532335103/7339040224 [03:28<14:15, 6784520.96it/s]^Z
+zsh: suspended  python baseline_test.py
+
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 8427
+Using character set: 0123456789
+Cracking Password:  84%|████████████████████████████████████████████████████████████████████████████████████████████▋                 | 8427/10000 [00:00<00:00, 5529630.76it/s]
+
+Success! The password was found: 8427
+Duration: 0:00:00.009067
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 3, 'entropy': 1.5, 'pool_size': 10, 'search_space': 10000, 'score': 12, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 8861
+Using character set: 0123456789
+Cracking Password:  89%|█████████████████████████████████████████████████████████████████████████████████████████████████▍            | 8861/10000 [00:00<00:00, 5651722.59it/s]
+
+Success! The password was found: 8861
+Duration: 0:00:00.001701
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 0132
+Using character set: 0123456789
+Cracking Password:   1%|█▍                                                                                                             | 132/10000 [00:00<00:00, 3766313.80it/s]
+
+Success! The password was found: 0132
+Duration: 0:00:00.000163
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 3, 'entropy': 1.5, 'pool_size': 10, 'search_space': 10000, 'score': 12, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 4202
+Using character set: 0123456789
+Cracking Password:  42%|██████████████████████████████████████████████▏                                                               | 4202/10000 [00:00<00:00, 4835244.28it/s]
+
+Success! The password was found: 4202
+Duration: 0:00:00.000988
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 4967
+Using character set: 0123456789
+Cracking Password:  50%|██████████████████████████████████████████████████████▋                                                       | 4967/10000 [00:00<00:00, 5656559.32it/s]
+
+Success! The password was found: 4967
+Duration: 0:00:00.000991
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 3, 'entropy': 1.5, 'pool_size': 10, 'search_space': 10000, 'score': 12, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 9577
+Using character set: 0123456789
+Cracking Password:  96%|█████████████████████████████████████████████████████████████████████████████████████████████████████████▎    | 9577/10000 [00:00<00:00, 5224876.35it/s]
+
+Success! The password was found: 9577
+Duration: 0:00:00.001971
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 5463
+Using character set: 0123456789
+Cracking Password:  55%|████████████████████████████████████████████████████████████                                                  | 5463/10000 [00:00<00:00, 5278388.10it/s]
+
+Success! The password was found: 5463
+Duration: 0:00:00.001209
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 6493
+Using character set: 0123456789
+Cracking Password:  65%|███████████████████████████████████████████████████████████████████████▍                                      | 6493/10000 [00:00<00:00, 5700987.20it/s]
+
+Success! The password was found: 6493
+Duration: 0:00:00.001245
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 4859
+Using character set: 0123456789
+Cracking Password:  49%|█████████████████████████████████████████████████████▍                                                        | 4859/10000 [00:00<00:00, 5697546.31it/s]
+
+Success! The password was found: 4859
+Duration: 0:00:00.000947
+running with timeout
+4
+0123456789
+{'length': 4, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 2.0, 'pool_size': 10, 'search_space': 10000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 6837
+Using character set: 0123456789
+Cracking Password:  68%|███████████████████████████████████████████████████████████████████████████▏                                  | 6837/10000 [00:00<00:00, 5726129.48it/s]
+
+Success! The password was found: 6837
+Duration: 0:00:00.001315
+10 out of 10 were cracked!
+
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 39228
+Using character set: 0123456789
+Cracking Password:  39%|██████████████████████████████████████████▎                                                                 | 39228/100000 [00:00<00:00, 5543043.40it/s]
+
+Success! The password was found: 39228
+Duration: 0:00:00.014814
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 75633
+Using character set: 0123456789
+Cracking Password:  76%|█████████████████████████████████████████████████████████████████████████████████▋                          | 75633/100000 [00:00<00:00, 5638001.54it/s]
+
+Success! The password was found: 75633
+Duration: 0:00:00.013572
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 35590
+Using character set: 0123456789
+Cracking Password:  36%|██████████████████████████████████████▍                                                                     | 35590/100000 [00:00<00:00, 5841105.00it/s]
+
+Success! The password was found: 35590
+Duration: 0:00:00.006237
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 45784
+Using character set: 0123456789
+Cracking Password:  46%|█████████████████████████████████████████████████▍                                                          | 45784/100000 [00:00<00:00, 6010015.47it/s]
+
+Success! The password was found: 45784
+Duration: 0:00:00.007748
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.321928094887362, 'pool_size': 10, 'search_space': 100000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 63754
+Using character set: 0123456789
+Cracking Password:  64%|████████████████████████████████████████████████████████████████████▊                                       | 63754/100000 [00:00<00:00, 5925055.00it/s]
+
+Success! The password was found: 63754
+Duration: 0:00:00.010884
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 81009
+Using character set: 0123456789
+Cracking Password:  81%|███████████████████████████████████████████████████████████████████████████████████████▍                    | 81009/100000 [00:00<00:00, 6026968.44it/s]
+
+Success! The password was found: 81009
+Duration: 0:00:00.013564
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.321928094887362, 'pool_size': 10, 'search_space': 100000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 28091
+Using character set: 0123456789
+Cracking Password:  28%|██████████████████████████████▎                                                                             | 28091/100000 [00:00<00:00, 6093410.93it/s]
+
+Success! The password was found: 28091
+Duration: 0:00:00.004723
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 3, 'entropy': 1.5219280948873621, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 26992
+Using character set: 0123456789
+Cracking Password:  27%|█████████████████████████████▏                                                                              | 26992/100000 [00:00<00:00, 6044132.91it/s]
+
+Success! The password was found: 26992
+Duration: 0:00:00.004574
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 42696
+Using character set: 0123456789
+Cracking Password:  43%|██████████████████████████████████████████████                                                              | 42696/100000 [00:00<00:00, 5856115.23it/s]
+
+Success! The password was found: 42696
+Duration: 0:00:00.007395
+running with timeout
+5
+0123456789
+{'length': 5, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9219280948873623, 'pool_size': 10, 'search_space': 100000, 'score': 13, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 19751
+Using character set: 0123456789
+Cracking Password:  20%|█████████████████████▎                                                                                      | 19751/100000 [00:00<00:00, 5946999.16it/s]
+
+Success! The password was found: 19751
+Duration: 0:00:00.003425
+10 out of 10 were cracked!
+
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9182958340544896, 'pool_size': 10, 'search_space': 1000000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 088406
+Using character set: 0123456789
+Cracking Password:   9%|█████████▍                                                                                                 | 88406/1000000 [00:00<00:00, 5473006.15it/s]
+
+Success! The password was found: 088406
+Duration: 0:00:00.023385
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.792481250360578, 'pool_size': 10, 'search_space': 1000000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 148088
+Using character set: 0123456789
+Cracking Password:  15%|███████████████▋                                                                                          | 148088/1000000 [00:00<00:00, 5784697.33it/s]
+
+Success! The password was found: 148088
+Duration: 0:00:00.025798
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2516291673878226, 'pool_size': 10, 'search_space': 1000000, 'score': 15, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 869190
+Using character set: 0123456789
+Cracking Password:  87%|████████████████████████████████████████████████████████████████████████████████████████████▏             | 869190/1000000 [00:00<00:00, 6277329.68it/s]
+
+Success! The password was found: 869190
+Duration: 0:00:00.138618
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9182958340544896, 'pool_size': 10, 'search_space': 1000000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 225865
+Using character set: 0123456789
+Cracking Password:  23%|███████████████████████▉                                                                                  | 225865/1000000 [00:00<00:00, 5957779.21it/s]
+
+Success! The password was found: 225865
+Duration: 0:00:00.038094
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 4, 'entropy': 1.9182958340544896, 'pool_size': 10, 'search_space': 1000000, 'score': 14, 'rating': 'Weak', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 947742
+Using character set: 0123456789
+Cracking Password:  95%|████████████████████████████████████████████████████████████████████████████████████████████████████▍     | 947742/1000000 [00:00<00:00, 6337333.94it/s]
+
+Success! The password was found: 947742
+Duration: 0:00:00.149693
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2516291673878226, 'pool_size': 10, 'search_space': 1000000, 'score': 15, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 054568
+Using character set: 0123456789
+Cracking Password:   5%|█████▊                                                                                                     | 54568/1000000 [00:00<00:00, 5880193.73it/s]
+
+Success! The password was found: 054568
+Duration: 0:00:00.009420
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.584962500721156, 'pool_size': 10, 'search_space': 1000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 987106
+Using character set: 0123456789
+Cracking Password:  99%|████████████████████████████████████████████████████████████████████████████████████████████████████████▋ | 987106/1000000 [00:00<00:00, 6379240.30it/s]
+
+Success! The password was found: 987106
+Duration: 0:00:00.154870
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2516291673878226, 'pool_size': 10, 'search_space': 1000000, 'score': 15, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 451200
+Using character set: 0123456789
+Cracking Password:  45%|███████████████████████████████████████████████▊                                                          | 451200/1000000 [00:00<00:00, 5857480.56it/s]
+
+Success! The password was found: 451200
+Duration: 0:00:00.077171
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.584962500721156, 'pool_size': 10, 'search_space': 1000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 261478
+Using character set: 0123456789
+Cracking Password:  26%|███████████████████████████▋                                                                              | 261478/1000000 [00:00<00:00, 5876430.48it/s]
+
+Success! The password was found: 261478
+Duration: 0:00:00.044626
+running with timeout
+6
+0123456789
+{'length': 6, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2516291673878226, 'pool_size': 10, 'search_space': 1000000, 'score': 15, 'rating': 'Medium', 'estimated_max_time_minutes': 0.0}
+The password to crack is: 343506
+Using character set: 0123456789
+Cracking Password:  34%|████████████████████████████████████▍                                                                     | 343506/1000000 [00:00<00:00, 5748931.99it/s]
+
+Success! The password was found: 343506
+Duration: 0:00:00.059873
+10 out of 10 were cracked!
+
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 9803916
+Using character set: 0123456789
+Cracking Password:  98%|█████████████████████████████████████████████████████████████████████████████████████████████████████▉  | 9803916/10000000 [00:01<00:00, 7259169.57it/s]
+
+Success! The password was found: 9803916
+Duration: 0:00:01.358320
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2359263506290326, 'pool_size': 10, 'search_space': 10000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 9790042
+Using character set: 0123456789
+Cracking Password:  98%|█████████████████████████████████████████████████████████████████████████████████████████████████████▊  | 9790042/10000000 [00:01<00:00, 7266567.25it/s]
+
+Success! The password was found: 9790042
+Duration: 0:00:01.347445
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 1982459
+Using character set: 0123456789
+Cracking Password:  20%|████████████████████▌                                                                                   | 1982459/10000000 [00:00<00:01, 6665450.12it/s]
+
+Success! The password was found: 1982459
+Duration: 0:00:00.297586
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2359263506290326, 'pool_size': 10, 'search_space': 10000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 9377044
+Using character set: 0123456789
+Cracking Password:  94%|█████████████████████████████████████████████████████████████████████████████████████████████████▌      | 9377044/10000000 [00:01<00:00, 7232962.37it/s]
+
+Success! The password was found: 9377044
+Duration: 0:00:01.296580
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 4705498
+Using character set: 0123456789
+Cracking Password:  47%|████████████████████████████████████████████████▉                                                       | 4705498/10000000 [00:00<00:00, 7074511.80it/s]
+
+Success! The password was found: 4705498
+Duration: 0:00:00.665319
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 2305975
+Using character set: 0123456789
+Cracking Password:  23%|███████████████████████▉                                                                                | 2305975/10000000 [00:00<00:01, 6789265.28it/s]
+
+Success! The password was found: 2305975
+Duration: 0:00:00.339802
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2359263506290326, 'pool_size': 10, 'search_space': 10000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 1054594
+Using character set: 0123456789
+Cracking Password:  11%|██████████▉                                                                                             | 1054594/10000000 [00:00<00:01, 6434528.36it/s]
+
+Success! The password was found: 1054594
+Duration: 0:00:00.164039
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 0609875
+Using character set: 0123456789
+Cracking Password:   6%|██████▍                                                                                                  | 609875/10000000 [00:00<00:01, 5813084.10it/s]
+
+Success! The password was found: 0609875
+Duration: 0:00:00.105045
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.521640636343318, 'pool_size': 10, 'search_space': 10000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 6815772
+Using character set: 0123456789
+Cracking Password:  68%|██████████████████████████████████████████████████████████████████████▉                                 | 6815772/10000000 [00:00<00:00, 7172548.80it/s]
+
+Success! The password was found: 6815772
+Duration: 0:00:00.950376
+running with timeout
+7
+0123456789
+{'length': 7, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.2359263506290326, 'pool_size': 10, 'search_space': 10000000, 'score': 16, 'rating': 'Medium', 'estimated_max_time_minutes': 0.02}
+The password to crack is: 9214154
+Using character set: 0123456789
+Cracking Password:  92%|███████████████████████████████████████████████████████████████████████████████████████████████▊        | 9214154/10000000 [00:01<00:00, 7236589.53it/s]
+
+Success! The password was found: 9214154
+Duration: 0:00:01.273434
+10 out of 10 were cracked!
+
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 7, 'entropy': 2.75, 'pool_size': 10, 'search_space': 100000000, 'score': 18, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 20423857
+Using character set: 0123456789
+Cracking Password:  20%|████████████████████▊                                                                                 | 20423857/100000000 [00:02<00:11, 6963928.15it/s]
+
+Success! The password was found: 20423857
+Duration: 0:00:02.939265
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 7, 'entropy': 2.75, 'pool_size': 10, 'search_space': 100000000, 'score': 18, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 43125784
+Using character set: 0123456789
+Cracking Password:  43%|███████████████████████████████████████████▉                                                          | 43125784/100000000 [00:06<00:08, 7090351.08it/s]
+
+Success! The password was found: 43125784
+Duration: 0:00:06.082536
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.0, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 55750851
+Using character set: 0123456789
+Cracking Password:  56%|████████████████████████████████████████████████████████▊                                             | 55750851/100000000 [00:07<00:06, 7065778.47it/s]
+
+Success! The password was found: 55750851
+Duration: 0:00:07.890412
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.4056390622295662, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 74296212
+Using character set: 0123456789
+Cracking Password:  74%|███████████████████████████████████████████████████████████████████████████▊                          | 74296212/100000000 [00:10<00:03, 7042144.14it/s]
+
+Success! The password was found: 74296212
+Duration: 0:00:10.550387
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 7, 'entropy': 2.75, 'pool_size': 10, 'search_space': 100000000, 'score': 18, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 74601872
+Using character set: 0123456789
+Cracking Password:  75%|████████████████████████████████████████████████████████████████████████████                          | 74601872/100000000 [00:10<00:03, 6956498.42it/s]
+
+Success! The password was found: 74601872
+Duration: 0:00:10.724211
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.0, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 98287188
+Using character set: 0123456789
+Cracking Password:  98%|████████████████████████████████████████████████████████████████████████████████████████████████████▎ | 98287188/100000000 [00:14<00:00, 6944946.89it/s]
+
+Success! The password was found: 98287188
+Duration: 0:00:14.152477
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.1556390622295662, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 96719914
+Using character set: 0123456789
+Cracking Password:  97%|██████████████████████████████████████████████████████████████████████████████████████████████████▋   | 96719914/100000000 [00:13<00:00, 6933938.53it/s]
+
+Success! The password was found: 96719914
+Duration: 0:00:13.948932
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.4056390622295662, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 94998703
+Using character set: 0123456789
+Cracking Password:  95%|████████████████████████████████████████████████████████████████████████████████████████████████▉     | 94998703/100000000 [00:13<00:00, 6911453.57it/s]
+
+Success! The password was found: 94998703
+Duration: 0:00:13.745267
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 6, 'entropy': 2.5, 'pool_size': 10, 'search_space': 100000000, 'score': 18, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 49048307
+Using character set: 0123456789
+Cracking Password:  49%|██████████████████████████████████████████████████                                                    | 49048307/100000000 [00:07<00:07, 6931231.69it/s]
+
+Success! The password was found: 49048307
+Duration: 0:00:07.076585
+running with timeout
+8
+0123456789
+{'length': 8, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.1556390622295662, 'pool_size': 10, 'search_space': 100000000, 'score': 17, 'rating': 'Medium', 'estimated_max_time_minutes': 0.24}
+The password to crack is: 42218249
+Using character set: 0123456789
+Cracking Password:  42%|███████████████████████████████████████████                                                           | 42218249/100000000 [00:06<00:08, 6925434.19it/s]
+
+Success! The password was found: 42218249
+Duration: 0:00:06.096289
+10 out of 10 were cracked!
+
+running with timeout
+9
+0123456789
+{'length': 9, 'categories_used': {'lowercase': False, 'uppercase': False, 'digits': True, 'specials': False}, 'unique_characters': 5, 'entropy': 2.197159723424149, 'pool_size': 10, 'search_space': 1000000000, 'score': 18, 'rating': 'Medium', 'estimated_max_time_minutes': 2.38}
+The password to crack is: 588981153
+Using character set: 0123456789
+Cracking Password:  59%|██████████████████████████████████████████████████████████▉                                         | 588981153/1000000000 [01:25<00:59, 6888766.85it/s]
+
+Success! The password was found: 588981153
+Duration: 0:01:25.506698

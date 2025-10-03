@@ -11,12 +11,12 @@
 input:
   mode: auto
   input_file_name: word+year.txt
-  minimum: 5
-  maximum: 5
+  minimum: 7
+  maximum: 7
   lowercase: true
-  uppercase: true
-  numbers: true
-  specials: true
+  uppercase: false
+  numbers: false
+  specials: false
 
 #########################
 # Algorithm - Controls what input is being used to test
@@ -30,12 +30,12 @@ input:
 #################################
 algorithm:
   type: bruteForce
-  minimum: 5
-  maximum: 5
+  minimum: 7
+  maximum: 7
   lowercase: true
-  uppercase: true
-  numbers: true
-  specials: true
+  uppercase: false
+  numbers: false
+  specials: false
   dictionary: word+year
 
 #########################
