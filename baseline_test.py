@@ -266,16 +266,13 @@ def brute_force(config_data):
         for length in range(min_length, max_length + 1):
             for p in itertools.product(characters, repeat=length):
                 if ''.join(p) == test_input:
-                    # Ensure final messages are printed after the progress bar
                     pbar.close()
                     print(f"\nSuccess! The password was found: {''.join(p)}")
-                    # Use a flag to break out of all loops
                     found = True
-                    break # Break inner loop
-
+                    break # Break on for iteration of itertools.product
                 pbar.update(1)
             if found:
-                break # Break outer loop
+                break # Break on for length in range
     if not found:
         print("\nPassword was not found within the specified length range.")
     end_time = datetime.datetime.now()
