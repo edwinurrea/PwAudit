@@ -1,0 +1,47 @@
+Total unique hashes to crack: 1000
+
+--- Phase 1: GNPassGAN Dictionary Attack ---
+Targeting 'target_hashes.txt' with pre-generated wordlist 'GNPassGAN_generated.txt'.
+
+--- Starting Attack: (GNPassGAN) ---
+0 hashes were already cracked in previous sessions. Targeting remaining: 1000
+Cracking (GNPassGAN):   0%|                                                                                                                        | 1/1000 [00:02<39:32,  2.37s/hashes]
+
+Attack 'GNPassGAN' completed in 3.33 seconds.
+Cracked 1 new passwords (Total: 1/1000).
+Cracking (GNPassGAN):   0%|                                                                                                                        | 1/1000 [00:03<54:08,  3.25s/hashes] 
+
+--- Phase 2: Prob-Hashcat Rule-Based Attack ---
+Applying the 'best66.rule' ruleset to 'RockyouPasswords01.txt'.
+
+--- Starting Attack: (Prob-Hashcat) ---
+1 hashes were already cracked in previous sessions. Targeting remaining: 999
+Cracking (Prob-Hashcat): 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1000/1000 [00:02<00:00, 349.36hashes/s] 
+
+Attack 'Prob-Hashcat' completed in 3.99 seconds.
+Cracked 999 new passwords (Total: 1000/1000).
+Cracking (Prob-Hashcat): 1001hashes [00:03, 250.88hashes/s]
+
+========================================
+--- FINAL SUMMARY ---
+========================================
+Algorithm: GNPassGAN
+  Cracked this run: 1
+  Total Cracked:    1 / 1000 (0.10%)
+  Total Time:       3.33 seconds
+  Avg Time per Crack: 3.3290 seconds
+
+Algorithm: Prob-Hashcat
+  Cracked this run: 999
+  Total Cracked:    1000 / 1000 (100.00%)
+  Total Time:       3.99 seconds
+  Avg Time per Crack: 0.0040 seconds
+
+
+Aggregate results saved to advanced_aggregate_results.csv.
+Cracked passwords (potfile) saved in: c:\Users\Blank\Downloads\schoolinstrutrash\PwAudit\PwAudit\advanced_algs\cracked_passwords_potfile.txt
+
+========================================
+--- Generating Detailed Password Analysis ---
+========================================
+Detailed password analysis saved to advanced_password_analysis.csv
