@@ -1,0 +1,4 @@
+# Required for the GNPassGAN module 
+torch
+numpy
+matplotlib
