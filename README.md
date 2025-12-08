@@ -1,76 +1,77 @@
-# PwAudit 🔑
-An Analysis of Modern Password-Cracking Algorithms.
+# 🔐 PwAudit: Modern Password Cracking Analysis
+### AI vs. Probability: A Comparative Study of GNPassGAN and Prob-Hashcat
 
-PwAudit is a research project that evaluates and compares password cracking algorithms, focusing on effectiveness, efficiency, and scalability.  
-Developed by Team 5 for Advanced Algorithms, CS6045, Fall 2025.
+## 📚 Overview
+**PwAudit** is a benchmarking framework designed to evaluate the efficacy of modern password cracking algorithms. We compared traditional baselines against two advanced methods: **GNPassGAN** (a Generative Adversarial Network) and **Prob-Hashcat** (a rule-based probabilistic model).
 
----
-
-## 🚀 Project Overview
-Password security remains one of the most critical issues in cybersecurity.  
-Attackers use various cracking strategies (brute force, dictionary, probabilistic models, and deep learning approaches like GNPassGAN).  
-Our project benchmarks these approaches to understand their trade-offs and provide defense recommendations.  
+Our research revealed a critical performance dichotomy: while Generative AI is capable of creating novel passwords, it "overthought" standard security targets. **Prob-Hashcat achieved a 100% success rate** in under 4 seconds, while GNPassGAN struggled with a 0.1% recovery rate on the same dataset, proving that probabilistic mutation remains the superior vector for standard dictionary-derivative passwords.
 
 ---
 
-## 🎯 Objectives
-- Implement brute force and dictionary-based password cracking algorithms as baselines.  
-- Compare GNPassGAN and Prob-Hashcat in depth.  
-- Evaluate algorithms on success rate, average crack time, efficiency, coverage, and scalability.  
-- Propose defense strategies (e.g., password policies, hashing practices) based on findings.  
+## 📊 Key Findings & Visuals
+
+**Prob-Hashcat** successfully recovered 100% of the targets across the entire entropy spectrum, effectively exploiting human patterns despite high theoretical complexity.
+
+### Performance Comparison
+
+| Algorithm | Type | Success Rate | Time to Crack | Complexity |
+| :--- | :--- | :--- | :--- | :--- |
+| **Prob-Hashcat** | Probabilistic Rules | **100.0%** | **3.99s** | $O(d \times r)$ |
+| **GNPassGAN** | Deep Learning (AI) | 0.1% | N/A* | $O(n)$ (Training: Hours) |
+| **Baseline** | Brute Force | Varies | Exp. High | $O(k^n)$ |
+
+*> GNPassGAN performance was limited by dataset alignment issues, prioritizing complex novel passwords over the target set.*
 
 ---
 
-## ⚙️ Tech Stack
-- **Language**: Python 3.10+
-- **Libraries/Tools**: NumPy, Hashlib, PyTorch, Matplotlib/Seaborn  
-- **Datasets**: RockYou (subset), HaveIBeenPwned (public lists), synthetic datasets  
+## 🛠️ The Algorithms
+
+### 🤖 GNPassGAN (Generative Adversarial Network)
+We implemented a pre-trained GAN to generate a custom wordlist of probabilistic password candidates.
+* **Method:** Generates a new, custom wordlist based on learned patterns rather than existing dictionaries.
+* **Result:** Struggled with simple targets; better suited for "future-proofing" against complex, machine-generated passwords.
+
+### 🎲 Prob-Hashcat (Accelerated Probabilistic Guessing)
+A "Dictionary Amplifier" approach utilizing Hashcat's rule engine.
+* **Method:** Applies the `best66.rule` set to a base dictionary (RockYou), performing mutations like toggling case, reversing strings, and appending dates.
+* **Result:** Highly effective at predicting human behavior.
 
 ---
 
-## 📂 Repo Structure
-- `algorithms/` → Implementations of cracking algorithms  
-- `experiments/` → Scripts for running benchmarks and scalability tests  
-- `evaluation/` → Metrics, analysis tools, and plots  
-- `docs/` → Reports and notes  
-- `demo/` → Demo-ready notebook for Oct 26 presentation  
+## 💻 Installation & Usage
 
----
+### Prerequisites
+* Python 3.x
+* [Hashcat](https://hashcat.net/hashcat/) installed and added to PATH.
+* **Note:** If you encounter `OpenCL` errors (Hashcat Issue #3365), ensure you are using absolute paths in your configuration.
 
-## 📊 Performance Metrics
-- **Success Rate** – % of passwords guessed  
-- **Avg. Time to Crack** – Mean cracking time per guess  
-- **Computational Efficiency** – CPU/GPU & memory usage  
-- **Coverage** – Diversity of cracked passwords (short/long, simple/complex)  
-- **Scalability** – Performance as dataset size and password length increase  
+### Setup
+```bash
+# Clone the repository
+git clone https://github.com/edwinurrea/PwAudit.git
 
----
+# Install dependencies
+pip install -r requirements.txt
+```
 
-## 🛡️ Backup Plan
-If GNPassGAN proves too computationally heavy, we will:  
-1. Use lightweight probabilistic models (Prob-Hashcat, SE#PCFG).  
-2. Limit dataset size/complexity to smaller experiments.  
-3. Utilize free cloud compute (Colab/AWS) for constrained GNPassGAN runs.  
+### Running the Benchmark
+```bash
+# Run Baseline evaluations
+python baseline_test.py
 
----
+# Run Prob-Hashcat and GNPassGAN evaluations
+python advanced_algorithms.py
 
-## 📅 Timeline
-- **Week 1–2**: Implement brute force + dictionary baselines  
-- **Week 3**: Dataset prep + scalability framework  
-- **Week 4**: Implement GNPassGAN/Prob-Hashcat + initial results  
-- **Week 5**: Evaluation metrics + plots  
-- **Oct 26**: Demo-ready notebook + defense strategies  
+# Generate Reports
+python make_graphs.py
+```
 
----
+### 👥 The Team
 
-## 👥 Team 5 Members
-- Ethan Hills – Algorithm Baselines Lead  
-- Edwin Urrea – Advanced Algorithm Lead  
-- Dameon Jones – Dataset & Scalability Lead  
-- Ashanti Harris – Evaluation & Metrics Lead  
-- Angie Onwuka – Documentation & Demo Lead  
+**Kennesaw State University - CS 6045: Advanced Algorithms**
 
----
-
-## 📜 License
-This project is for academic purposes only. Not intended for real-world password cracking or malicious use.
+* **Edwin Urrea** - Team Lead 
+* **Angela Onwuka** - Documentation 
+* **Ashanti Harris** - Evaluations & Metrics 
+* **Ethan Hills** - Baselines
+* **Dameon Jones** - Dataset & Scalability
